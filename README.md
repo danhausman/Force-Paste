@@ -7,8 +7,8 @@ Little AppleScript application for macOS which allows pasting text even when it�
 
 ### Install
 
-1. [Download (ZIP, ≈15KB)](https://github.com/EugeneDae/Force-Paste/releases/download/1.0.1/Force-Paste.zip) app and drag it to `/Applications`.
-
+1. [Download (ZIP, ≈18KB)](https://github.com/danhausman/Force-Paste/releases/download/1.0.2/Force.Paste.zip) app and drag it to `/Applications`.
+ 
 
 2. Build and install\
 (run xcode-select --install first if swiftc is not installed)\
